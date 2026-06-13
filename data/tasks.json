@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Complete Python roadmap Day 1 project",
+    "priority": "high",
+    "category": "Study",
+    "status": "pending",
+    "created_at": "2026-06-13T09:00:00",
+    "completed_at": null,
+    "due_date": "2026-06-13"
+  },
+  {
+    "id": 2,
+    "title": "Push today's project to GitHub",
+    "priority": "high",
+    "category": "Study",
+    "status": "pending",
+    "created_at": "2026-06-13T09:01:00",
+    "completed_at": null,
+    "due_date": "2026-06-13"
+  },
+  {
+    "id": 3,
+    "title": "Read Python documentation on dataclasses",
+    "priority": "medium",
+    "category": "Learning",
+    "status": "completed",
+    "created_at": "2026-06-13T08:00:00",
+    "completed_at": "2026-06-13T08:45:00",
+    "due_date": null
+  },
+  {
+    "id": 4,
+    "title": "Buy groceries from the market",
+    "priority": "low",
+    "category": "Personal",
+    "status": "pending",
+    "created_at": "2026-06-13T07:30:00",
+    "completed_at": null,
+    "due_date": "2026-06-14"
+  },
+  {
+    "id": 5,
+    "title": "Write LinkedIn post about Day 1 project",
+    "priority": "medium",
+    "category": "Career",
+    "status": "pending",
+    "created_at": "2026-06-13T09:05:00",
+    "completed_at": null,
+    "due_date": "2026-06-13"
+  }
+]

@@ -1,0 +1,56 @@
+# ============================================================
+# Smart CLI To-Do Manager — .gitignore
+# These files will NOT be uploaded to GitHub
+# ============================================================
+
+# --- Python Virtual Environment ---
+venv/
+env/
+.env/
+ENV/
+
+# --- Python Cache Files ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# --- Environment Variables (NEVER upload this) ---
+.env
+.env.local
+.env.production
+
+# --- Test & Coverage Reports ---
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# --- IDE & Editor Files ---
+.vscode/settings.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- OS Generated Files ---
+.DS_Store          # Mac
+Thumbs.db          # Windows
+Desktop.ini        # Windows
+
+# --- Log Files ---
+logs/
+*.log
+
+# --- Distribution / Build ---
+dist/
+build/
+*.egg-info/
+*.egg
+
+# --- Jupyter Notebooks (if added later) ---
+.ipynb_checkpoints/
+
+# --- Data files that should stay local ---
+# data/tasks.json   ← uncomment this line if you don't want
+#                     to share your personal tasks on GitHub

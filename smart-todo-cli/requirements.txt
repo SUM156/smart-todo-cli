@@ -1,0 +1,18 @@
+# ============================================================
+# Smart CLI To-Do Manager — requirements.txt
+# Install all packages with: pip install -r requirements.txt
+# ============================================================
+
+# Terminal colors and styling
+colorama==0.4.6        # Adds color support for Windows terminals
+
+# Testing framework
+pytest==8.2.0          # Runs all unit tests
+pytest-cov==5.0.0      # Shows code coverage report
+
+# Code quality (optional but professional)
+flake8==7.0.0          # Checks PEP8 code style
+
+# Note: All other modules used (os, json, sys, datetime,
+# dataclasses, logging, typing) are Python built-ins.
+# No extra install needed for them.

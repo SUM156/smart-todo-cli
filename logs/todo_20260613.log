@@ -1,0 +1,523 @@
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_save_and_load0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_save_and_load0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 2 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_save_and_load0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_empty_storage_returns_emp0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_empty_storage_returns_emp0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_clear_removes_all0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_clear_removes_all0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 0 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_clear_removes_all0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_clear_removes_all0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_persistence_across_instan0\shared.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_persistence_across_instan0\shared.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 1 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_persistence_across_instan0\shared.json
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_simple_task0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_simple_task0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_simple_task0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Buy groceries'
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_task_with_all_fields0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_task_with_all_fields0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_task_with_all_fields0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Study Python'
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Task 1'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #2: 'Task 2'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 3 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #3: 'Task 3'
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_empty_title_raises0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_empty_title_raises0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_invalid_priority_rais0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_invalid_priority_rais0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_very_long_title_raise0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_very_long_title_raise0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_whitespace_only_title0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_add_whitespace_only_title0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_complete_task0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_complete_task0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_complete_task0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Finish project'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_complete_task0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Completed task #1
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_complete_nonexistent_rais0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_complete_nonexistent_rais0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_complete_already_complete0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_complete_already_complete0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_complete_already_complete0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Already done'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_complete_already_complete0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Completed task #1
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Reopen me'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Completed task #1
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Reopened task #1
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_reopen_pending_task_raise0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_reopen_pending_task_raise0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_reopen_pending_task_raise0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Still pending'
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_title0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_title0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_title0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Old title'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_title0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Edited task #1
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_priority0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_priority0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_priority0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Task'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_priority0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Edited task #1
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_none_keeps_value0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_none_keeps_value0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_none_keeps_value0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Keep me'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_none_keeps_value0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Edited task #1
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_nonexistent_raises0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_edit_nonexistent_raises0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_delete_task0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_delete_task0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_delete_task0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'To be deleted'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 0 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_delete_task0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Deleted task #1
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_delete_nonexistent_raises0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_delete_nonexistent_raises0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_delete_completed0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_delete_completed0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_delete_completed0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Active'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_delete_completed0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #2: 'Done'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_delete_completed0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Completed task #2
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_delete_completed0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Deleted 1 completed tasks
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_search_by_title_keyword0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_search_by_title_keyword0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_search_by_title_keyword0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Buy groceries'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_search_by_title_keyword0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #2: 'Call the doctor'
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_search_case_insensitive0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_search_case_insensitive0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_search_case_insensitive0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Study Python'
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_search_empty_keyword_retu0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_search_empty_keyword_retu0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_search_empty_keyword_retu0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Something'
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_filter_by_priority0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_filter_by_priority0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_filter_by_priority0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'High task'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_filter_by_priority0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #2: 'Low task'
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_filter_by_category0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_filter_by_category0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_filter_by_category0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Work task'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_filter_by_category0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #2: 'Personal task'
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_empty0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_empty0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'Task A'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #2: 'Task B'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 3 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #3: 'Task C'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 3 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Completed task #3
+2026-06-13 23:00:51 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:00:51 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #1: 'H1'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #2: 'H2'
+2026-06-13 23:00:51 | DEBUG    | src.storage | Saved 3 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-0\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:00:51 | INFO     | src.todo_manager | Added task #3: 'L1'
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_save_and_load0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_save_and_load0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 2 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_save_and_load0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_empty_storage_returns_emp0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_empty_storage_returns_emp0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_clear_removes_all0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_clear_removes_all0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 0 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_clear_removes_all0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_clear_removes_all0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_persistence_across_instan0\shared.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_persistence_across_instan0\shared.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 1 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_persistence_across_instan0\shared.json
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_simple_task0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_simple_task0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_simple_task0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Buy groceries'
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_task_with_all_fields0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_task_with_all_fields0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_task_with_all_fields0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Study Python'
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Task 1'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #2: 'Task 2'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 3 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #3: 'Task 3'
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_empty_title_raises0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_empty_title_raises0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_invalid_priority_rais0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_invalid_priority_rais0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_very_long_title_raise0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_very_long_title_raise0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_whitespace_only_title0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_add_whitespace_only_title0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_complete_task0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_complete_task0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_complete_task0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Finish project'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_complete_task0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Completed task #1
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_complete_nonexistent_rais0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_complete_nonexistent_rais0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_complete_already_complete0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_complete_already_complete0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_complete_already_complete0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Already done'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_complete_already_complete0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Completed task #1
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Reopen me'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Completed task #1
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Reopened task #1
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_reopen_pending_task_raise0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_reopen_pending_task_raise0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_reopen_pending_task_raise0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Still pending'
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_title0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_title0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_title0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Old title'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_title0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Edited task #1
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_priority0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_priority0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_priority0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Task'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_priority0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Edited task #1
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_none_keeps_value0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_none_keeps_value0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_none_keeps_value0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Keep me'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_none_keeps_value0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Edited task #1
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_nonexistent_raises0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_edit_nonexistent_raises0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_delete_task0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_delete_task0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_delete_task0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'To be deleted'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 0 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_delete_task0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Deleted task #1
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_delete_nonexistent_raises0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_delete_nonexistent_raises0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_delete_completed0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_delete_completed0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_delete_completed0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Active'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_delete_completed0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #2: 'Done'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_delete_completed0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Completed task #2
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_delete_completed0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Deleted 1 completed tasks
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_search_by_title_keyword0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_search_by_title_keyword0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_search_by_title_keyword0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Buy groceries'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_search_by_title_keyword0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #2: 'Call the doctor'
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_search_case_insensitive0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_search_case_insensitive0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_search_case_insensitive0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Study Python'
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_search_empty_keyword_retu0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_search_empty_keyword_retu0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_search_empty_keyword_retu0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Something'
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_filter_by_priority0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_filter_by_priority0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_filter_by_priority0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'High task'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_filter_by_priority0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #2: 'Low task'
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_filter_by_category0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_filter_by_category0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_filter_by_category0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Work task'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_filter_by_category0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #2: 'Personal task'
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_empty0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_empty0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'Task A'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #2: 'Task B'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 3 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #3: 'Task C'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 3 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Completed task #3
+2026-06-13 23:02:15 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #1: 'H1'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #2: 'H2'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Saved 3 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-1\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | Added task #3: 'L1'
+2026-06-13 23:02:15 | DEBUG    | src.storage | Loaded 5 tasks from E:\60-Day Python AI Portfolio Roadmap\smart-todo-cli\data\tasks.json
+2026-06-13 23:02:15 | INFO     | src.todo_manager | TodoManager initialized with 5 tasks
+2026-06-13 23:09:24 | DEBUG    | src.storage | Loaded 5 tasks from E:\60-Day Python AI Portfolio Roadmap\smart-todo-cli\data\tasks.json
+2026-06-13 23:09:24 | INFO     | src.todo_manager | TodoManager initialized with 5 tasks
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_save_and_load0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_save_and_load0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 2 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_save_and_load0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_empty_storage_returns_emp0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_empty_storage_returns_emp0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_clear_removes_all0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_clear_removes_all0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 0 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_clear_removes_all0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_clear_removes_all0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_persistence_across_instan0\shared.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_persistence_across_instan0\shared.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 1 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_persistence_across_instan0\shared.json
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_simple_task0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_simple_task0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_simple_task0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Added task #1: 'Buy groceries'
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_task_with_all_fields0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_task_with_all_fields0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_task_with_all_fields0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Added task #1: 'Study Python'
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Added task #1: 'Task 1'
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Added task #2: 'Task 2'
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 3 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_ids_are_sequential0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Added task #3: 'Task 3'
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_empty_title_raises0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_empty_title_raises0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_invalid_priority_rais0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_invalid_priority_rais0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_very_long_title_raise0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_very_long_title_raise0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_whitespace_only_title0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_add_whitespace_only_title0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_complete_task0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_complete_task0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_complete_task0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Added task #1: 'Finish project'
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_complete_task0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Completed task #1
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_complete_nonexistent_rais0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_complete_nonexistent_rais0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_complete_already_complete0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_complete_already_complete0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_complete_already_complete0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Added task #1: 'Already done'
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_complete_already_complete0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Completed task #1
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Added task #1: 'Reopen me'
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Completed task #1
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_reopen_completed_task0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Reopened task #1
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_reopen_pending_task_raise0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_reopen_pending_task_raise0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_reopen_pending_task_raise0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Added task #1: 'Still pending'
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_title0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_title0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_title0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Added task #1: 'Old title'
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_title0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Edited task #1
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_priority0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_priority0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_priority0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Added task #1: 'Task'
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_priority0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Edited task #1
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_none_keeps_value0\test_tasks.json
+2026-06-13 23:11:29 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_none_keeps_value0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_none_keeps_value0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Added task #1: 'Keep me'
+2026-06-13 23:11:29 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_none_keeps_value0\test_tasks.json
+2026-06-13 23:11:29 | INFO     | src.todo_manager | Edited task #1
+2026-06-13 23:11:29 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_nonexistent_raises0\test_tasks.json
+2026-06-13 23:11:30 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_edit_nonexistent_raises0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:30 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_delete_task0\test_tasks.json
+2026-06-13 23:11:30 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_delete_task0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_delete_task0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #1: 'To be deleted'
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 0 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_delete_task0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Deleted task #1
+2026-06-13 23:11:30 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_delete_nonexistent_raises0\test_tasks.json
+2026-06-13 23:11:30 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_delete_nonexistent_raises0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:30 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_delete_completed0\test_tasks.json
+2026-06-13 23:11:30 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_delete_completed0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_delete_completed0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #1: 'Active'
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_delete_completed0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #2: 'Done'
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_delete_completed0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Completed task #2
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_delete_completed0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Deleted 1 completed tasks
+2026-06-13 23:11:30 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_search_by_title_keyword0\test_tasks.json
+2026-06-13 23:11:30 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_search_by_title_keyword0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_search_by_title_keyword0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #1: 'Buy groceries'
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_search_by_title_keyword0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #2: 'Call the doctor'
+2026-06-13 23:11:30 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_search_case_insensitive0\test_tasks.json
+2026-06-13 23:11:30 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_search_case_insensitive0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_search_case_insensitive0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #1: 'Study Python'
+2026-06-13 23:11:30 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_search_empty_keyword_retu0\test_tasks.json
+2026-06-13 23:11:30 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_search_empty_keyword_retu0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_search_empty_keyword_retu0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #1: 'Something'
+2026-06-13 23:11:30 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_filter_by_priority0\test_tasks.json
+2026-06-13 23:11:30 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_filter_by_priority0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_filter_by_priority0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #1: 'High task'
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_filter_by_priority0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #2: 'Low task'
+2026-06-13 23:11:30 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_filter_by_category0\test_tasks.json
+2026-06-13 23:11:30 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_filter_by_category0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_filter_by_category0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #1: 'Work task'
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_filter_by_category0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #2: 'Personal task'
+2026-06-13 23:11:30 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_empty0\test_tasks.json
+2026-06-13 23:11:30 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_empty0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:30 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:11:30 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #1: 'Task A'
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #2: 'Task B'
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 3 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #3: 'Task C'
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 3 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_with_tasks0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Completed task #3
+2026-06-13 23:11:30 | INFO     | src.storage | Created new task file: C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:11:30 | DEBUG    | src.storage | Loaded 0 tasks from C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | TodoManager initialized with 0 tasks
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 1 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #1: 'H1'
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 2 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #2: 'H2'
+2026-06-13 23:11:30 | DEBUG    | src.storage | Saved 3 tasks to C:\Users\iamsi\AppData\Local\Temp\pytest-of-SD\pytest-2\test_stats_by_priority0\test_tasks.json
+2026-06-13 23:11:30 | INFO     | src.todo_manager | Added task #3: 'L1'

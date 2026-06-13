@@ -1,0 +1,556 @@
+╔══════════════════════════════════════════════════════════════════╗
+║           SMART CLI TO-DO MANAGER — COMPLETE GUIDE              ║
+║                    DAY 1 OF 60 PROJECTS                         ║
+║         Read this file FIRST before doing anything!             ║
+╚══════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📋 QUICK SUMMARY CARD
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  PROJECT NAME    : Smart CLI To-Do Manager
+  TOTAL FILES     : 12 files
+  TOTAL FOLDERS   : 6 folders
+  MAIN RUN FILE   : main.py
+  RUN COMMAND     : python main.py
+  PYTHON VERSION  : 3.9 or higher
+  DIFFICULTY      : Beginner-Friendly
+  TIME TO SETUP   : 10-15 minutes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🗺️ FILE MAP — YOUR PROJECT LOOKS LIKE THIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+smart-todo-cli/
+│
+├── 📁 src/                  ← All Python source code
+│   ├── 🐍 __init__.py       ← Makes src a package (leave empty)
+│   ├── 🐍 todo_model.py     ← The Task data structure
+│   ├── 🐍 storage.py        ← Saves/loads tasks from JSON
+│   ├── 🐍 todo_manager.py   ← All task logic (add/delete/edit)
+│   ├── 🐍 display.py        ← Colors and terminal output
+│   ├── 🐍 cli.py            ← Menu and user input handling
+│   └── 🐍 logger.py         ← Records app activity to log file
+│
+├── 📁 tests/                ← All test files
+│   ├── 🐍 __init__.py       ← Makes tests a package
+│   └── 🐍 test_todo.py      ← 30+ unit tests
+│
+├── 📁 data/                 ← Where tasks are saved
+│   └── 📄 tasks.json        ← Your tasks stored here (auto-created)
+│
+├── 📁 docs/                 ← Documentation (empty for now)
+├── 📁 logs/                 ← Log files (auto-created when you run)
+├── 📁 assets/               ← Screenshots for README
+│
+├── 🐍 main.py               ← ⭐ START HERE — runs the whole app
+├── 📄 requirements.txt      ← List of packages to install
+├── 📄 README.md             ← GitHub project description
+├── 📄 .gitignore            ← Tells Git what NOT to upload
+├── 📄 setup.py              ← Package configuration
+├── 📄 pytest.ini            ← Test configuration
+└── 📄 GUIDE.txt             ← THIS FILE you are reading now
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 SETUP STEPS — FOLLOW ONE BY ONE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+════════════════════════════════════════
+STEP 1 — CREATE YOUR PROJECT FOLDER
+════════════════════════════════════════
+
+Option A — Using File Explorer (easier):
+  1. Go to your Desktop
+  2. Right-click → New Folder
+  3. Name it exactly:  smart-todo-cli
+
+Option B — Using Terminal:
+  cd Desktop
+  mkdir smart-todo-cli
+  cd smart-todo-cli
+
+✅ DONE WHEN: You see the empty folder on Desktop.
+
+════════════════════════════════════════
+STEP 2 — OPEN IN VS CODE
+════════════════════════════════════════
+
+  1. Open VS Code application
+  2. Click:  File → Open Folder
+  3. Select your  smart-todo-cli  folder
+  4. Click "Open" or "Select Folder"
+
+✅ DONE WHEN: You see "smart-todo-cli" in VS Code left panel.
+
+════════════════════════════════════════
+STEP 3 — CREATE ALL FOLDERS
+════════════════════════════════════════
+
+In VS Code left panel (Explorer):
+  Right-click on the folder name → "New Folder"
+
+Create these 6 folders:
+  [ ] src
+  [ ] tests
+  [ ] data
+  [ ] docs
+  [ ] logs
+  [ ] assets
+
+⚠️  IMPORTANT: Folder names must be EXACTLY as shown above.
+    All lowercase. No spaces. No capital letters.
+
+✅ DONE WHEN: You see all 6 folders in VS Code left panel.
+
+════════════════════════════════════════
+STEP 4 — CREATE ALL FILES
+════════════════════════════════════════
+
+Right-click on each folder → "New File" and create:
+
+In the MAIN folder (smart-todo-cli/):
+  [ ] main.py
+  [ ] requirements.txt
+  [ ] README.md
+  [ ] .gitignore
+  [ ] setup.py
+  [ ] pytest.ini
+  [ ] GUIDE.txt
+
+In the src/ folder:
+  [ ] __init__.py
+  [ ] todo_model.py
+  [ ] storage.py
+  [ ] todo_manager.py
+  [ ] display.py
+  [ ] cli.py
+  [ ] logger.py
+
+In the tests/ folder:
+  [ ] __init__.py
+  [ ] test_todo.py
+
+In the data/ folder:
+  [ ] tasks.json
+
+⚠️  IMPORTANT:
+    - __init__.py has TWO underscores before AND after "init"
+    - .gitignore starts with a DOT
+    - File names are CASE SENSITIVE
+
+✅ DONE WHEN: All files are created and visible in VS Code.
+
+════════════════════════════════════════
+STEP 5 — COPY CODE INTO EACH FILE
+════════════════════════════════════════
+
+For EACH file, do this:
+  1. Click the file name in VS Code left panel
+  2. File opens on the right side
+  3. Click inside the file content area
+  4. Press Ctrl+A  (Windows) or Cmd+A  (Mac) — selects all
+  5. Press Delete key — clears the file
+  6. Find the matching code from the project files provided
+  7. Copy the code  (Ctrl+C or Cmd+C)
+  8. Paste it in    (Ctrl+V or Cmd+V)
+  9. Save the file  (Ctrl+S or Cmd+S)
+
+Copy code into these files in this order:
+  [ ] main.py              ← from main.py
+  [ ] src/__init__.py      ← just one comment line
+  [ ] src/logger.py        ← from src/logger.py
+  [ ] src/todo_model.py    ← from src/todo_model.py
+  [ ] src/storage.py       ← from src/storage.py
+  [ ] src/todo_manager.py  ← from src/todo_manager.py
+  [ ] src/display.py       ← from src/display.py
+  [ ] src/cli.py           ← from src/cli.py
+  [ ] tests/__init__.py    ← just one comment line
+  [ ] tests/test_todo.py   ← from tests/test_todo.py
+  [ ] data/tasks.json      ← from data/tasks.json
+  [ ] requirements.txt     ← from requirements.txt
+  [ ] .gitignore           ← from .gitignore
+  [ ] setup.py             ← from setup.py
+  [ ] pytest.ini           ← from pytest.ini
+
+✅ DONE WHEN: All checkboxes ticked. All files saved (no dot
+   on tab means saved — VS Code shows unsaved with a dot ●).
+
+════════════════════════════════════════
+STEP 6 — OPEN THE TERMINAL IN VS CODE
+════════════════════════════════════════
+
+Press:  Ctrl + `  (the backtick key — top left of keyboard,
+                   same key as ~ tilde)
+
+OR click:  Terminal → New Terminal  (from top menu)
+
+You will see a black/dark panel at the bottom of VS Code.
+
+Make sure the terminal shows your project folder path:
+  C:\Users\YourName\Desktop\smart-todo-cli>   (Windows)
+  ~/Desktop/smart-todo-cli$                   (Mac/Linux)
+
+⚠️  If you see a different folder, type:
+    cd Desktop/smart-todo-cli   and press Enter
+
+✅ DONE WHEN: Terminal is open and shows your project path.
+
+════════════════════════════════════════
+STEP 7 — CHECK PYTHON IS INSTALLED
+════════════════════════════════════════
+
+In the terminal, type this and press Enter:
+  python --version
+
+You should see something like:
+  Python 3.11.0
+
+✅ DONE WHEN: You see Python 3.9 or higher.
+
+❌ IF YOU SEE AN ERROR:
+   Go to  https://python.org/downloads
+   Download Python 3.11 (recommended)
+   Install it, then restart VS Code and try again.
+
+════════════════════════════════════════
+STEP 8 — CREATE VIRTUAL ENVIRONMENT
+════════════════════════════════════════
+
+A virtual environment keeps this project's packages separate
+from other Python projects on your computer.
+
+Type this in terminal and press Enter:
+
+  Windows:
+  python -m venv venv
+
+  Mac/Linux:
+  python3 -m venv venv
+
+Wait 10-20 seconds. Now ACTIVATE it:
+
+  Windows:
+  venv\Scripts\activate
+
+  Mac/Linux:
+  source venv/bin/activate
+
+✅ SUCCESS SIGN: You will see  (venv)  at the START of your
+  terminal line, like this:
+  (venv) C:\Users\YourName\Desktop\smart-todo-cli>
+
+⚠️  REMEMBER: Every time you open VS Code for this project,
+   you must activate venv again with the activate command above.
+
+✅ DONE WHEN: You see (venv) in your terminal line.
+
+════════════════════════════════════════
+STEP 9 — INSTALL ALL PACKAGES
+════════════════════════════════════════
+
+Make sure (venv) is showing in terminal.
+Type this EXACT command and press Enter:
+
+  pip install -r requirements.txt
+
+You will see text scrolling as packages download.
+Wait for it to finish (30 seconds to 2 minutes).
+
+✅ SUCCESS MESSAGE:
+  "Successfully installed colorama-0.4.6 ..."
+
+✅ DONE WHEN: Terminal shows "Successfully installed" and
+   returns to your project path.
+
+════════════════════════════════════════
+STEP 10 — RUN THE PROJECT! 🎉
+════════════════════════════════════════
+
+Make sure (venv) is showing in terminal.
+Type this and press Enter:
+
+  python main.py
+
+YOU WILL SEE THIS ON SCREEN:
+╔══════════════════════════════════════════════╗
+║      ✅  Smart CLI To-Do Manager  ✅          ║
+║      Day 1 of 60 · Python Portfolio           ║
+╚══════════════════════════════════════════════╝
+
+And then the main menu with numbered options!
+
+HOW TO USE THE APP:
+  → Type a number and press Enter to choose an option
+  → Type 1 → Enter → type a task title → press Enter
+  → Type 2 → Enter to see all your tasks
+  → Type 0 → Enter to exit
+
+✅ DONE WHEN: You see the banner and menu on screen! 🎉
+
+════════════════════════════════════════
+STEP 11 — RUN THE TESTS
+════════════════════════════════════════
+
+Make sure (venv) is active. Type:
+
+  python -m pytest tests/ -v
+
+You will see each test run with PASSED or FAILED status.
+
+✅ SUCCESS LOOKS LIKE:
+  test_todo.py::TestTodoModel::test_todo_creation PASSED
+  test_todo.py::TestStorage::test_save_and_load PASSED
+  ...
+  ====== 30 passed in 0.5s ======
+
+✅ DONE WHEN: All tests show PASSED in green.
+
+❌ IF TESTS FAIL:
+   Make sure all files are saved correctly.
+   Make sure venv is activated.
+   Make sure pip install -r requirements.txt was done.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📤 GITHUB UPLOAD GUIDE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+════════════════════════════════════════
+GITHUB STEP 1 — CREATE ACCOUNT (if needed)
+════════════════════════════════════════
+
+  1. Go to:  https://github.com
+  2. Click "Sign Up" if you don't have an account
+  3. Choose a professional username (your real name or initials)
+     Example: ali-dev  or  muhammad-ali  or  malidev
+  4. Verify your email
+
+✅ DONE WHEN: You are logged into GitHub.
+
+════════════════════════════════════════
+GITHUB STEP 2 — CREATE NEW REPOSITORY
+════════════════════════════════════════
+
+  1. On GitHub, click the GREEN "New" button (top left)
+     OR go to:  https://github.com/new
+
+  2. Fill in these fields:
+     Repository name:  smart-todo-cli
+     Description:      A CLI To-Do Manager with priorities,
+                       categories, and JSON storage | Day 1/60
+     Visibility:       ✅ Public  (so recruiters can see it)
+
+  3. IMPORTANT — Do NOT tick any of these:
+     ❌ Add a README file
+     ❌ Add .gitignore
+     ❌ Choose a license
+     (We already have these files — don't create duplicates!)
+
+  4. Click the GREEN "Create repository" button
+
+✅ DONE WHEN: GitHub shows an empty repo page with a URL like:
+   https://github.com/your-username/smart-todo-cli
+
+  COPY THAT URL — you will need it in the next step!
+
+════════════════════════════════════════
+GITHUB STEP 3 — UPLOAD FROM VS CODE
+════════════════════════════════════════
+
+Go back to VS Code terminal.
+Make sure (venv) is active.
+Run these commands ONE BY ONE.
+WAIT for each to finish before the next one.
+
+─────────────────────────────────
+COMMAND 1: Initialize Git
+─────────────────────────────────
+  git init
+
+  What this does: Creates a hidden .git folder that tracks
+  all changes to your code. Run this only ONCE per project.
+
+─────────────────────────────────
+COMMAND 2: Stage All Files
+─────────────────────────────────
+  git add .
+
+  What this does: The dot (.) means "add ALL files".
+  This prepares all your files to be committed.
+  You won't see a success message — that's normal!
+
+─────────────────────────────────
+COMMAND 3: Save a Snapshot
+─────────────────────────────────
+  git commit -m "Day 1: Smart CLI To-Do Manager - initial commit"
+
+  What this does: Creates a permanent snapshot of your code
+  with a message describing what you did.
+
+  ✅ You should see:
+  [main (root-commit) abc1234] Day 1: Smart CLI To-Do Manager
+  12 files changed, 500 insertions(+)
+
+─────────────────────────────────
+COMMAND 4: Set Branch Name
+─────────────────────────────────
+  git branch -M main
+
+  What this does: Renames your branch to "main".
+  GitHub uses "main" as the standard branch name.
+
+─────────────────────────────────
+COMMAND 5: Connect to GitHub
+─────────────────────────────────
+  git remote add origin https://github.com/YOUR_USERNAME/smart-todo-cli.git
+
+  ⚠️  REPLACE "YOUR_USERNAME" with your actual GitHub username!
+  Example: git remote add origin https://github.com/ali-dev/smart-todo-cli.git
+
+  What this does: Connects your local computer to your
+  GitHub repository online.
+
+─────────────────────────────────
+COMMAND 6: Upload to GitHub! 🚀
+─────────────────────────────────
+  git push -u origin main
+
+  What this does: Uploads all your code to GitHub!
+  The -u flag means future pushes only need "git push".
+
+  ✅ You should see:
+  Enumerating objects: 20, done.
+  Writing objects: 100% ...
+  To https://github.com/YOUR_USERNAME/smart-todo-cli.git
+   * [new branch]  main → main
+
+════════════════════════════════════════
+GITHUB STEP 4 — CHECK YOUR REPO
+════════════════════════════════════════
+
+  1. Go to:  https://github.com/YOUR_USERNAME/smart-todo-cli
+  2. Refresh the page
+  3. You should see ALL your files listed!
+  4. Click README.md — it should show a nicely formatted page
+
+✅ DONE WHEN: All files visible on GitHub!
+
+════════════════════════════════════════
+GITHUB STEP 5 — ADD TOPICS/TAGS
+════════════════════════════════════════
+
+Topics help people find your project on GitHub.
+
+  1. On your repo page, click the ⚙️ gear icon next to "About"
+     (top right of the file list)
+  2. In the "Topics" box, add these one by one:
+     python
+     cli
+     todo-app
+     productivity
+     json
+     command-line
+     portfolio
+     python-project
+  3. Click "Save changes"
+
+✅ DONE WHEN: Colored topic badges appear under your repo name.
+
+════════════════════════════════════════
+GITHUB STEP 6 — DAILY UPDATE COMMANDS
+════════════════════════════════════════
+
+Every time you change code and want to update GitHub,
+just run these 3 commands:
+
+  git add .
+  git commit -m "Update: describe what you changed here"
+  git push
+
+That's it! Only 3 commands every time after the first upload.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ FINAL CHECKLIST — TICK BEFORE YOU SLEEP TONIGHT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PROJECT SETUP:
+  [ ] smart-todo-cli folder created on Desktop
+  [ ] All 6 sub-folders created (src, tests, data, docs, logs, assets)
+  [ ] All 16 files created with correct names
+  [ ] All code copied and saved in every file
+  [ ] No file has any placeholder text like "add code here"
+
+RUNNING:
+  [ ] python --version shows 3.9+
+  [ ] Virtual environment created (venv folder exists)
+  [ ] (venv) shows in terminal
+  [ ] pip install -r requirements.txt completed successfully
+  [ ] python main.py runs and shows the menu
+  [ ] App accepts input and adds/lists tasks correctly
+  [ ] python -m pytest tests/ -v shows all PASSED
+
+GITHUB:
+  [ ] GitHub account created and email verified
+  [ ] New repository "smart-todo-cli" created on GitHub
+  [ ] git init done in your project folder
+  [ ] git add . done
+  [ ] git commit done with message
+  [ ] git branch -M main done
+  [ ] git remote add origin done (with YOUR username)
+  [ ] git push done
+  [ ] Refresh GitHub — all files visible
+  [ ] README.md displays nicely on GitHub page
+  [ ] Topics/tags added (python, cli, todo-app, etc.)
+
+QUALITY:
+  [ ] .gitignore file is present (protects private files)
+  [ ] No passwords or API keys in any file
+  [ ] Your name updated in setup.py (author field)
+  [ ] Your GitHub URL updated in setup.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎉 CONGRATULATIONS!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+If all checkboxes are ticked, you have:
+  ✅ Built a production-quality Python CLI app
+  ✅ Written clean, modular, professional code
+  ✅ Written 30+ unit tests
+  ✅ Uploaded your first project to GitHub
+  ✅ Completed Day 1 of 60! 
+
+1 down. 59 to go. Let's GO! 🚀
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🆘 COMMON ERRORS & FIXES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ERROR: "python is not recognized"
+FIX:   Install Python from python.org
+       During install, tick "Add Python to PATH" ✅
+
+ERROR: "No module named 'colorama'"
+FIX:   Make sure (venv) is active, then run:
+       pip install -r requirements.txt
+
+ERROR: "ModuleNotFoundError: No module named 'src'"
+FIX:   Make sure you are running from the PROJECT ROOT folder
+       (smart-todo-cli), NOT from inside the src folder.
+       The terminal path should show: .../smart-todo-cli>
+       Run: python main.py (NOT python src/main.py)
+
+ERROR: "git is not recognized"
+FIX:   Install Git from: https://git-scm.com/downloads
+       Restart VS Code after installing.
+
+ERROR: "remote origin already exists"
+FIX:   Run: git remote remove origin
+       Then run the git remote add origin command again.
+
+ERROR: "Permission denied (publickey)"
+FIX:   Use HTTPS URL (not SSH) for git remote add origin.
+       Make sure URL starts with https:// not git@
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
